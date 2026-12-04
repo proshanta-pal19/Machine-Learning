@@ -1,0 +1,14 @@
+{
+  "shop": "Corner Store",
+  "open": true,
+  "products": [
+    {
+      "name": "rice",
+      "price": 80
+    },
+    {
+      "name": "lentils",
+      "price": 120
+    }
+  ]
+}
